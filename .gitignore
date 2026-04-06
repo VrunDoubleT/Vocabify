@@ -1,0 +1,101 @@
+# ========================
+# NODE MODULES
+# ========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+
+# ========================
+# ENVIRONMENT VARIABLES
+# ========================
+.env
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+
+# ========================
+# REACT / FRONTEND BUILD
+# ========================
+build/
+dist/
+.next/
+out/
+coverage/
+
+# ========================
+# NODEJS / BACKEND
+# ========================
+logs/
+*.log
+pids/
+*.pid
+*.seed
+*.pid.lock
+lib-cov/
+.nyc_output/
+.grunt/
+bower_components/
+.lock-wscript
+jspm_packages/
+typings/
+.node_repl_history
+.npm
+.eslintcache
+.stylelintcache
+.cache/
+.parcel-cache/
+
+# ========================
+# IDE / EDITOR
+# ========================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# ========================
+# OPERATING SYSTEM
+# ========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ========================
+# TESTING
+# ========================
+coverage/
+*.lcov
+.jest-cache/
+
+# ========================
+# DOCKER (nếu dùng)
+# ========================
+.dockerignore
+docker-compose.override.yml
+
+# ========================
+# MISC
+# ========================
+*.tgz
+*.zip
+*.tar.gz
+.temp/
+.tmp/
+tmp/
+temp/

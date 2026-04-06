@@ -1,0 +1,76 @@
+@import 'tailwindcss';
+
+@keyframes shake {
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+    25% {
+        transform: translateX(-6px);
+    }
+    50% {
+        transform: translateX(6px);
+    }
+    75% {
+        transform: translateX(-3px);
+    }
+}
+
+.scrollbar-gutter {
+    scrollbar-gutter: stable;
+}
+
+.animate-shake {
+    animation: shake 0.4s ease;
+}
+
+/* ---------- CHO CHROME / EDGE / SAFARI (WebKit) ---------- */
+/* Selector toàn cục cho phần tử có class .custom-scroll */
+.custom-scroll::-webkit-scrollbar {
+    width: 10px; /* chiều ngang scrollbar */
+    height: 10px;
+}
+
+.custom-scroll::-webkit-scrollbar-track {
+    background: transparent; /* nền track (có thể trong suốt để thấy background phía sau) */
+    border-radius: 9999px;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.18); /* màu thumb nhẹ phù hợp glass */
+    border-radius: 9999px;
+    border: 1px solid rgba(255, 255, 255, 0.2); /* viền sáng nhẹ tạo cảm giác kính */
+    min-height: 30px;
+    backdrop-filter: blur(6px); /* nếu muốn thêm blur (chỉ hiệu quả khi thumb có transparency) */
+}
+
+/* hover effect cho thumb */
+.custom-scroll::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.32);
+    border-color: rgba(255, 255, 255, 0.28);
+}
+
+/* optional: góc tròn track khi mảnh */
+.custom-scroll::-webkit-scrollbar-corner {
+    background: transparent;
+}
+
+/* Firefox */
+.custom-scroll {
+    /* 'thin' | 'auto' | 'none' */
+    scrollbar-width: thin;
+    /* scrollbar-color: thumbColor trackColor */
+    scrollbar-color: rgba(255, 255, 255, 0.18) transparent;
+}
+
+/* Nếu muốn hover effect trên firefox, cần JS để toggle class hoặc dùng color changes on :hover */
+.custom-scroll:hover {
+    scrollbar-color: rgba(255, 255, 255, 0.32) transparent;
+}
+
+.hide-scroll {
+    scrollbar-width: none; /* firefox */
+}
+.hide-scroll::-webkit-scrollbar {
+    display: none; /* webkit */
+}
